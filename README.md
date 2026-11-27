@@ -1,4 +1,4 @@
-I like reading about and writing good type systems and compilers. Feel free to reach out to 
+I like reading about and implementing type systems and compilers. Feel free to reach out to 
 [debarchiton@proton.me](mailto:debarchiton@proton.me) if you want to talk about 
 type systems, compilers, functional programming, free software, game emulation,
 FPGAs, digital sovereignty, astronomy, archaeology, progressive music,
